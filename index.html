@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Esdras Gnanhouele, développeur front-end junior à Cotonou</title>
+<meta name="description" content="Esdras Gnanhouele, développeur front-end junior à Cotonou : sites vitrines, landing pages et applications React. Projets, compétences et contact.">
+<meta name="theme-color" content="#0c0c0c">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Esdras Gnanhouele, développeur front-end junior">
+<meta property="og:description" content="Sites vitrines, landing pages et applications React. Basé à Cotonou.">
+<meta property="og:image" content="og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/kanit-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Esdras Gnanhouele", "jobTitle": "Développeur front-end junior", "email": "mailto:esdrashermes365@gmail.com", "telephone": "+2290157175681", "address": {"@type": "PostalAddress", "addressLocality": "Cotonou", "addressCountry": "BJ"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "EIG Bénin"}, "knowsAbout": ["React", "JavaScript", "HTML", "CSS", "Laravel", "Node.js"]}</script>
+
+<script>
+/* Avant le premier affichage : thème mémorisé (sombre par défaut) et langue, pour éviter tout clignotement. */
+(function () {
+  var d = document.documentElement; d.classList.add('js')
+  try {
+    if (localStorage.getItem('theme') === 'light') { d.setAttribute('data-theme', 'light'); var m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = '#f4f6f8' }
+    var l = localStorage.getItem('lang') || ((navigator.language || 'fr').toLowerCase().indexOf('en') === 0 ? 'en' : 'fr')
+    if (l === 'en') d.classList.add('lang-wait')
+  } catch (e) {}
+})()
+</script>
+</head>
+<body>
+<a class="skip" href="#a-propos" data-i18n="skip">Aller au contenu</a>
+
+<header class="site-header" id="top">
+  <nav class="nav" aria-label="Navigation principale" data-i18n-aria="nav.label">
+    <a class="brand" href="#accueil" aria-label="Esdras, retour en haut de page" data-i18n-aria="nav.home">Esdras</a>
+    <ul class="links" id="menu">
+      <li><a href="#a-propos" data-i18n="nav.about">À propos</a></li>
+      <li><a href="#parcours" data-i18n="nav.journey">Parcours</a></li>
+      <li><a href="#competences" data-i18n="nav.skills">Compétences</a></li>
+      <li><a href="#services" data-i18n="nav.services">Services</a></li>
+      <li><a href="#projets" data-i18n="nav.projects">Projets</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="tools">
+      <div class="lang" role="group" aria-label="Langue" data-i18n-aria="lang.label">
+        <button type="button" data-lang="fr" lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="icon-btn" id="theme-btn" type="button" aria-label="Passer au thème clair"><svg class="ic ic-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="ic ic-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path class="b1" d="M4 7h16"/><path class="b2" d="M4 12h16"/><path class="b3" d="M4 17h16"/></svg></button>
+    </div>
+  </nav>
+</header>
+
+<div class="portrait" id="portrait">
+  <canvas id="cv" role="img" aria-label="Portrait animé d'Esdras : la tête et le regard suivent le curseur" data-i18n-aria="avatar.alt"></canvas>
+</div>
+
+<main id="main">
+  <section class="hero" id="accueil" aria-labelledby="titre">
+    <div class="hero-copy" id="hero-copy">
+      <h1 id="titre"><span id="fit" data-i18n="hero.title">Je suis Esdras</span></h1>
+    </div>
+    <div class="bottom">
+      <p class="tag" data-i18n="hero.tag">Je conçois des sites et des applications web clairs et rapides, pour les entreprises qui veulent être trouvées et contactées en ligne.</p>
+      <div class="hero-actions"><a class="ghost" href="#projets" data-i18n="hero.cta2">Voir mes projets</a><a class="cta" href="#contact" data-i18n="hero.cta">Me contacter</a></div>
+    </div>
+  </section>
+
+  <section class="about" id="a-propos" aria-labelledby="t-about">
+    <h2 id="t-about" class="fi" data-i18n="about.title">À propos</h2>
+    <div class="prose fi">
+      <p data-i18n="about.p1">Je suis Esdras, développeur front-end junior à Cotonou, en troisième année de génie logiciel à l'EIG Bénin. Je développe avec React depuis environ un an, et j'utilise Laravel ou Node.js quand un projet a besoin d'un serveur.</p>
+      <p data-i18n="about.p2">Je pars d'une maquette ou d'une description, je construis l'interface en React ou en HTML, CSS et JavaScript selon le besoin, puis je la mets en ligne sur Vercel. Je cherche mes premières missions freelance, pour des petites structures qui veulent un site clair et rapide.</p>
+    </div>
+  </section>
+
+  <section class="journey" id="parcours" aria-labelledby="t-journey">
+    <h2 id="t-journey" class="fi" data-i18n="journey.title">Parcours</h2>
+    <ul class="tl" id="tl"></ul>
+    <p class="note fi" data-i18n="journey.note">Les étapes sont données dans l'ordre, sans dates.</p>
+  </section>
+
+  <section class="skills" id="competences" aria-labelledby="t-skills">
+    <h2 id="t-skills" class="fi" data-i18n="skills.title">Compétences</h2>
+    <div class="marquee" id="marquee" role="region" aria-label="Technologies utilisées" data-i18n-aria="skills.marquee" tabindex="0">
+      <ul class="mq-track" id="mq"></ul>
+    </div>
+    <button class="mini mq-toggle" id="mq-toggle" type="button" aria-pressed="false" data-i18n="skills.pause">Mettre le défilement en pause</button>
+    <noscript><p>Front-end : HTML, CSS, JavaScript, React.js, API. Outils : Git, GitHub, Vercel, Render. Back-end selon les projets : PHP, Laravel, Python, Node.js.</p></noscript>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="t-services">
+    <h2 id="t-services" class="fi" data-i18n="services.title">Services</h2>
+    <p class="intro fi" data-i18n="services.intro">Chaque prestation répond à un besoin précis. Dites-moi lequel, je vous réponds avec ce que je peux faire et ce que cela demande.</p>
+    <ol class="svc" id="svc"></ol>
+    <p class="quote"><a class="cta" href="#contact" data-subject="" id="quote" data-i18n="services.quote">Demander un devis</a><span data-i18n="services.quote.note">Réponse par e-mail ou WhatsApp.</span></p>
+    <noscript><p>Développement web, création de sites web, refonte web, e-commerce, intégration UI/UX, maintenance.</p></noscript>
+  </section>
+
+  <section class="projects" id="projets" aria-labelledby="t-projets">
+    <h2 id="t-projets" class="fi" data-i18n="projects.title">Projets</h2>
+    <p class="intro fi" data-i18n="projects.intro">Cinq réalisations, chacune avec son statut réel et ses technologies.</p>
+    <div class="stack" id="stack"></div>
+    <noscript><p>Active JavaScript pour voir le détail des projets (Braise, MaBoutique.bj, Special Panini, Novatask, Reelmark), ou écris-moi pour en discuter.</p></noscript>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="t-contact">
+    <h2 id="t-contact" class="fi" data-i18n="contact.title">Contact</h2>
+    <div class="contact-grid">
+      <div class="fi">
+        <h3 data-i18n="contact.write">Écris-moi</h3>
+        <p class="lead" data-i18n="contact.lead">Dis-moi en quelques lignes ce dont tu as besoin et pour quand. Je te réponds par e-mail ou sur WhatsApp.</p>
+        <form class="cform" id="cform" novalidate data-endpoint="https://formspree.io/f/xwloqjeg">
+          <div class="field"><label for="f-name" data-i18n="form.name">Nom complet</label><div class="inp"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><input id="f-name" name="nom" type="text" autocomplete="name" placeholder="Ton nom" data-i18n-ph="form.name.ph" required aria-describedby="e-name"></div><p class="err" id="e-name" role="alert"></p></div>
+          <div class="field"><label for="f-email" data-i18n="form.email">Adresse e-mail</label><div class="inp"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><input id="f-email" name="email" type="email" autocomplete="email" placeholder="toi@exemple.com" data-i18n-ph="form.email.ph" required aria-describedby="e-email"></div><p class="err" id="e-email" role="alert"></p></div>
+          <div class="field"><label for="f-tel"><span data-i18n="form.tel">Téléphone ou WhatsApp</span> <span class="opt" data-i18n="form.optional">(facultatif)</span></label><div class="inp"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><input id="f-tel" name="telephone" type="tel" autocomplete="tel" placeholder="+229 ..."></div></div>
+          <div class="field"><label for="f-sujet" data-i18n="form.subject">Objet</label><div class="inp"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><input id="f-sujet" name="objet" type="text" placeholder="Site vitrine, landing page" data-i18n-ph="form.subject.ph" required aria-describedby="e-sujet"></div><p class="err" id="e-sujet" role="alert"></p></div>
+          <div class="field wide"><label for="f-msg" data-i18n="form.message">Ton message</label><div class="inp area"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg><textarea id="f-msg" name="message" rows="5" placeholder="Décris ton projet" data-i18n-ph="form.message.ph" required minlength="10" aria-describedby="e-msg"></textarea></div><p class="err" id="e-msg" role="alert"></p></div>
+          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="send"><button class="cta" type="submit" id="send" data-i18n="form.send">Envoyer le message</button><p class="status" id="form-status" role="status" aria-live="polite"></p></div>
+        </form>
+        <div class="done" id="done" hidden><h3 data-i18n="form.done.title" tabindex="-1">Message envoyé</h3><p data-i18n="form.done.text">Merci, j'ai bien reçu ton message. Je te réponds dès que possible.</p><button class="ghost" type="button" id="again" data-i18n="form.done.again">Écrire un autre message</button></div>
+      </div>
+      <aside class="info-col fi" style="--dl:.1s" aria-label="Coordonnées" data-i18n-aria="coords.label">
+        <h3 data-i18n="coords.title">Coordonnées</h3>
+        <ul class="coords">
+          <li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-i18n="coords.place">Cotonou, Bénin</span></li>
+          <li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><a href="tel:+2290157175681">+229 01 57 17 56 81</a></li>
+          <li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 19z"/></svg><a id="wa" href="https://wa.me/2290157175681" target="_blank" rel="noopener"><span data-i18n="coords.wa">Écrire sur WhatsApp</span><span class="sr" id="wa-sr"> (nouvel onglet)</span></a></li>
+          <li><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="mailrow"><a id="mail" href="mailto:esdrashermes365@gmail.com">esdrashermes365@gmail.com</a><button class="mini" id="copy" type="button" data-i18n="copy">Copier</button></span></li>
+        </ul>
+        <p class="cvrow"><a class="ghost" id="cv-link" href="#" hidden download data-i18n="contact.cv">Télécharger mon CV (PDF)</a></p>
+        <ul class="social" id="social"></ul>
+        <p class="sr" id="copy-status" role="status" aria-live="polite"></p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span data-i18n="foot.copy">© 2026 Esdras Gnanhouele. Aucun cookie, aucune mesure d'audience.</span>
+  <span class="foot-links"><a href="mentions-legales.html" data-i18n="foot.legal">Mentions légales</a><a href="#accueil" data-i18n="foot.top">Haut de page</a></span>
+</footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
